@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchainhub
+langsmith
+pydantic
+ipykernel
+tavily-python  # use for searching
+python-dotenv
+requests  # required for using external website

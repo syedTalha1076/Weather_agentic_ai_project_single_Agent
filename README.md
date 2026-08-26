@@ -1,1 +1,3 @@
-# Weather_agentic_ai_project_single_Agent
+uv init 
+uv venv 
+.venv\Scripts\activate
